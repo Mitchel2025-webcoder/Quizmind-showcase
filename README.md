@@ -5,4 +5,4 @@ testing knowledge and learning more engaging.
 
 ## 🚀 Live Demo
 
-[Click here to try QuizMaster](https://quizmind-blue.vercel.app)
+[Click here to try QuizMind](https://quizmind-blue.vercel.app)
